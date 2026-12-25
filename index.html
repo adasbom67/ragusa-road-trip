@@ -1,1 +1,51 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sicily road-trip guides</title><style>body{margin:0;font-family:system-ui;background:#f6f2eb;color:#24313a}.tabs{position:sticky;top:0;z-index:2;display:flex;gap:8px;padding:12px;background:#183b46}.tabs a{color:white;text-decoration:none;padding:10px 16px;border-radius:8px;background:#315b64}.tabs a.active{background:#c7663c}iframe{display:block;width:100%;height:calc(100vh - 64px);min-height:900px;border:0}</style></head><body><nav class="tabs"><a class="active" href="ragusa-shareable-road-trip.html">Ragusa road trip</a><a href="catania-itinerary.html">Catania, Taormina & Etna</a></nav><iframe src="ragusa-shareable-road-trip.html" title="Ragusa road trip guide"></iframe></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Sicily · A road trip in four days</title>
+  <meta name="description" content="A four-day road trip through Sicily, from Ragusa and the Valley of the Temples to Mount Etna and the Ionian coast. Explore an interactive map and local food guide.">
+  <link rel="icon" href="assets/sun.svg">
+  <link rel="preload" href="assets/sicily.webp" as="image">
+  <link rel="preload" href="assets/dm-sans-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="assets/sun.svg" width="46" height="46" alt=""><span>Sicily</span><small>Road trip</small></div>
+    <nav aria-label="Itineraries">
+      <a href="#ragusa/1" aria-current="page">Ragusa</a>
+      <a href="#naxos/1">Giardini Naxos</a>
+    </nav>
+    <div class="actions">
+      <button id="food" aria-label="Food guide"><svg><use href="assets/icons.svg#utensils"/></svg><span>Food guide</span></button>
+      <button id="share" aria-label="Share trip"><svg><use href="assets/icons.svg#share-2"/></svg><span>Share</span></button>
+    </div>
+  </header>
+  <main>
+    <section id="atlas" aria-label="Interactive route map">
+      <div id="surface" tabindex="0" aria-label="Pan with arrow keys, zoom with plus and minus">
+        <canvas aria-hidden="true"></canvas>
+        <div id="markers"></div>
+      </div>
+      <div id="north" aria-hidden="true">N
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" stroke-width=".7" opacity=".6"/><path d="M24 1L31 36L24 31L17 36Z" fill="white"/><path d="M24 1L24 31L17 36Z" fill="currentColor"/></svg>
+      </div>
+      <div id="tools">
+        <button aria-label="Fit route" id="fit" title="Fit route"><svg><use href="assets/icons.svg#maximize"/></svg></button>
+        <div><button aria-label="Zoom in" id="in"><svg><use href="assets/icons.svg#plus"/></svg></button>
+        <button aria-label="Zoom out" id="out"><svg><use href="assets/icons.svg#minus"/></svg></button></div>
+      </div>
+      <div class="key"><span id="scale"></span><button id="credits"><span>© OpenStreetMap · </span>Map &amp; photo credits</button></div>
+    </section>
+    <aside id="guide" aria-label="Daily itinerary">
+      <div id="sheet"></div>
+      <noscript>Please enable JavaScript to explore the interactive road trip.</noscript>
+    </aside>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div role="status" id="status"></div>
+  </main>
+</body>
+</html>

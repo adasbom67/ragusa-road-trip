@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 48" fill="none" stroke="#252525" stroke-width="2.15" stroke-linecap="round">
+<path d="M5 30q5-4 10 0t10 0t10 0t11 0M9 36q3-2 7 0t9 0t10 0t8 0M16 42q4 2 9 0t10 0"/>
+<path d="M16.5 25a9.5 9.5 0 0 1 19 0Z" stroke-width="1" fill="#252525"/>
+<path d="M26 12V3" transform="rotate(-90,26,25)"/>
+<path d="M26 12V7" transform="rotate(-75,26,25)"/>
+<path d="M26 12V3" transform="rotate(-60,26,25)"/>
+<path d="M26 12V7" transform="rotate(-45,26,25)"/>
+<path d="M26 12V3" transform="rotate(-30,26,25)"/>
+<path d="M26 12V7" transform="rotate(-15,26,25)"/>
+<path d="M26 12V3" transform="rotate(0,26,25)"/>
+<path d="M26 12V7" transform="rotate(15,26,25)"/>
+<path d="M26 12V3" transform="rotate(30,26,25)"/>
+<path d="M26 12V7" transform="rotate(45,26,25)"/>
+<path d="M26 12V3" transform="rotate(60,26,25)"/>
+<path d="M26 12V7" transform="rotate(75,26,25)"/>
+<path d="M26 12V3" transform="rotate(90,26,25)"/>
+</svg>
